@@ -1,0 +1,5 @@
+# Bluetooth
+bluetooth.device.default_name=AQUOS zero
+
+# USB
+vendor.usb.product_string=AQUOS zero
